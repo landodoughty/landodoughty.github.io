@@ -113,23 +113,30 @@
 
         <div class="col-md-4">
           <h3>Project Summary</h3>
-          <p>A Java circuit simulator for designing passive circuits and graphing how they behave over time.</p>
+          <p>A Java circuit simulator for designing passive circuits and graphing how they behave over time, later ported to JavaScript so it runs right in the browser.</p>
           <h3>Project Details</h3>
           <ul>
             <li>Simulate passive circuits with capacitors, inductors, and resistors</li>
             <li>Graph circuit behavior and get component voltages and currents at any time</li>
             <li>Control simulation precision to ensure the best data possible is collected</li>
             <li>Detects purely resistive circuits and outputs final values without simulation</li>
+            <li>Ported to JavaScript for a web version that runs in any browser</li>
           </ul>
           <h3>Links</h3>
           <div class="row text-center">
-            <div class="col-sm-6 col-xs-6">
+            <div class="col-sm-4 col-xs-4">
+              <a href="https://www.landondoughty.com/Circuit-Simulator/" target="_blank" style="color: black;">
+                <i class="fa fa-play-circle fa-2x" style="margin-bottom:5px;"></i>
+                <p>Try It</p>
+              </a>
+            </div>
+            <div class="col-sm-4 col-xs-4">
               <a href="https://github.com/landodoughty/Circuit-Simulator/tree/main" target="_blank" style="color: black;">
                 <i class="fa fa-github fa-2x" style="margin-bottom:5px;"></i>
                 <p>GitHub</p>
               </a>
             </div>
-            <div class="col-sm-6 col-xs-6">
+            <div class="col-sm-4 col-xs-4">
               <a href="https://youtu.be/FtBQfRbzuTs" target="_blank" style="color: black;">
                 <i class="fa fa-youtube-play fa-2x" style="margin-bottom:5px;"></i>
                 <p>Examples</p>
@@ -151,6 +158,9 @@
             <li>Recognizes purely resistive circuits and solves directly for the final voltage, current and power of each component, with no time-stepping needed.</li>
             <li>Adjustable simulation precision, so you can trade speed for accuracy.</li>
           </ul>
+        <h4>Web Version</h4>
+          <p>I originally wrote the simulator in Processing, a Java-based environment, so running it meant installing Java or Processing. I later ported it to JavaScript with p5.js, the JavaScript version of Processing, and adapted it for the web. Each original <code>.pde</code> file has a matching <code>.js</code> file, and the controls work the same as in the desktop version. It now runs in any modern browser with nothing to install.</p>
+          <p><a href="https://www.landondoughty.com/Circuit-Simulator/" target="_blank">Try the Circuit Simulator in your browser &raquo;</a></p>
         </div>
       </div>
 
@@ -192,7 +202,7 @@
         <div class="row">
           <div class="col-lg-12">
             <p>Copyright &copy; Landon Doughty <span id="getCurrentDate"></span>
-            <br> Published June 21, 2025 &middot; Updated November 4, 2026 </p>
+            <br> Published June 21, 2025 &middot; Updated December 11, 2026 </p>
           </div>
         </div>
       </footer>
